@@ -18,7 +18,7 @@ function calculateAge() {
     let d2 = today.getDate();
     let m2 = today.getMonth() + 1;
     let y2 = today.getFullYear();
-
+  
     // --- Difference placeholders ---
     let d3, m3, y3;
     y3 = y2 - y1; // start with year difference
@@ -45,7 +45,6 @@ function calculateAge() {
         y3--;
     }
 
-    // --- Show result on page ---
     result.innerHTML = `You are <span>${y3}</span> years,
                         <span>${m3}</span> months and 
                         <span>${d3}</span> days old.`;
