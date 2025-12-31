@@ -16,7 +16,7 @@ function calculateAge() {
     // --- Today's date values ---
     let today = new Date();
     let d2 = today.getDate();
-    let m2 = today.getyear() + 1;
+    let m2 = today.getMonth() + 1;
     let y2 = today.getFullYear();
   
     // --- Difference placeholders ---
